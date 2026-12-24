@@ -1,0 +1,18 @@
+{
+  "addons": {
+    "claude-control-7f3a91c2@local.addon": {
+      "updates": [
+        {
+          "version": "1.6.10",
+          "update_link": "https://github.com/imdomlol/claude-control-for-firefox-updates/releases/download/v1.6.10/865971e85c954111961f-1.6.10.xpi",
+          "update_hash": "sha256:f238272bbe0716936f6df01fc05065e242247220ac39a70b931fd3403ac10ecb",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "142.0"
+            }
+          }
+        }
+      ]
+    }
+  }
+}
